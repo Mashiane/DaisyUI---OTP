@@ -2,6 +2,8 @@
 
 A lightweight, customizable OTP (One-Time Password) input component built as a native Web Component. Perfect for implementing verification codes, PINs, and secure authentication flows.
 
+Check this YouTube Video - https://youtu.be/zSZg6x9mS_o
+
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Web Components](https://img.shields.io/badge/web-components-orange.svg)
 ![Vanilla JS](https://img.shields.io/badge/vanilla-js-yellow.svg)
